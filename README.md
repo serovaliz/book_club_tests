@@ -1,5 +1,5 @@
 # book_club_tests
-![Java](/media/icons/Java.png) ![Gradle](/media/icons/Gradle.png) ![Rest-Assured](/media/icons/Rest-Assured.png) ![IntelliJ IDEA](/media/icons/Intelij_IDEA.png) ![JUnit5](/media/icons/JUnit5.png) ![Jenkins](/media/icons/Jenkins.png) ![Allure Report](/media/icons/Allure_Report.png) ![Allure TestOps](/media/icons/AllureTestOps.png) ![Telegram](/media/icons/Telegram.png)
+![Java](/media/icons/Java.png) ![Gradle](/media/icons/Gradle.png) ![Rest-Assured](/media/icons/Rest-Assured.png) ![IntelliJ IDEA](/media/icons/Intelij_IDEA.png) ![JUnit5](/media/icons/JUnit5.png) ![Jenkins](/media/icons/Jenkins.png) ![Allure Report](/media/icons/Allure_Report.png) 
 
 ## Описание проекта
 Учебный проект реализации автотестирования **REST API + UI**.<br/>
